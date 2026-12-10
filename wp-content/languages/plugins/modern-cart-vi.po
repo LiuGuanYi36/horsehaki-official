@@ -1,0 +1,198 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Modern Cart 1.1.1\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Subtotal"
+msgstr "Tạm tính"
+
+msgid "Discount"
+msgstr "Giảm giá"
+
+msgid "Your cart is not available right now. Please reload the page and try again."
+msgstr "Giỏ hàng hiện chưa khả dụng. Vui lòng tải lại trang và thử lại."
+
+msgid "Shipping"
+msgstr "Vận chuyển"
+
+msgid "Total"
+msgstr "Tổng cộng"
+
+msgid "estimated for %s"
+msgstr "ước tính cho %s"
+
+msgid "(includes %s)"
+msgstr "(đã gồm %s)"
+
+msgid "Cart Subtotal"
+msgstr "Tạm tính giỏ hàng"
+
+msgid "Shipping Cost"
+msgstr "Phí vận chuyển"
+
+msgid "Tax Amount"
+msgstr "Tiền thuế"
+
+msgid "Discount Amount"
+msgstr "Số tiền giảm"
+
+msgid "Cart Total"
+msgstr "Tổng giỏ hàng"
+
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+msgid "You're {amount} away from free shipping!"
+msgstr "Chỉ cần mua thêm {amount} để được miễn phí vận chuyển!"
+
+msgid "Awesome pick! You've unlocked free shipping."
+msgstr "Tuyệt vời! Bạn đã được miễn phí vận chuyển."
+
+msgid "Nonce verification failed."
+msgstr "Xác thực phiên không thành công."
+
+msgid "Review Your Cart"
+msgstr "Xem lại giỏ hàng"
+
+msgid "Got a Discount Code?"
+msgstr "Bạn có mã giảm giá?"
+
+msgid "Enter discount code"
+msgstr "Nhập mã giảm giá"
+
+msgid "OR"
+msgstr "HOẶC"
+
+msgid "Your Cart Is Empty, Let's Fix That!"
+msgstr "Giỏ hàng đang trống, hãy thêm sản phẩm nhé!"
+
+msgid "Add"
+msgstr "Thêm"
+
+msgid "Applied Coupons"
+msgstr "Mã đã áp dụng"
+
+msgid "Coupon \"%1$s\" (%2$s)"
+msgstr "Mã \"%1$s\" (%2$s)"
+
+msgid "Remove coupon %1$s (%2$s)"
+msgstr "Xóa mã %1$s (%2$s)"
+
+msgid "Remove coupon"
+msgstr "Xóa mã giảm giá"
+
+msgid "Apply"
+msgstr "Áp dụng"
+
+msgid "Checkout now"
+msgstr "Thanh toán ngay"
+
+msgid "Your cart is empty. Shop now"
+msgstr "Giỏ hàng đang trống. Mua sắm ngay"
+
+msgid "Your Cart Is Empty"
+msgstr "Giỏ hàng của bạn đang trống"
+
+msgid "Check out our shop to see what's available"
+msgstr "Xem cửa hàng để chọn sản phẩm"
+
+msgid "View details"
+msgstr "Xem chi tiết"
+
+msgid "Product details"
+msgstr "Chi tiết sản phẩm"
+
+msgid "Available on backorder"
+msgstr "Cho phép đặt trước"
+
+msgid "View %s product page"
+msgstr "Xem trang sản phẩm %s"
+
+msgid "Sale!"
+msgstr "Giảm giá!"
+
+msgid "Remove Item From Cart"
+msgstr "Xóa sản phẩm khỏi giỏ hàng"
+
+msgid "Remove"
+msgstr "Xóa"
+
+msgid "Shipping Fee"
+msgstr "Phí vận chuyển"
+
+msgid "Est. Tax & Fees"
+msgstr "Thuế và phí (ước tính)"
+
+msgid "Order Summary"
+msgstr "Tóm tắt đơn hàng"
+
+msgid "Enter coupon code"
+msgstr "Nhập mã giảm giá"
+
+msgid "Coupon code"
+msgstr "Mã giảm giá"
+
+msgid "Apply coupon code"
+msgstr "Áp dụng mã giảm giá"
+
+msgid "Free shipping progress"
+msgstr "Tiến độ miễn phí vận chuyển"
+
+msgid "Close cart"
+msgstr "Đóng giỏ hàng"
+
+msgid "%d items in cart"
+msgstr "%d sản phẩm trong giỏ hàng"
+
+msgid "Powered by"
+msgstr "Cung cấp bởi"
+
+msgid "CartFlows"
+msgstr "CartFlows"
+
+msgid "(opens in a new tab)"
+msgstr "(mở trong tab mới)"
+
+msgid "Product Price"
+msgstr "Giá sản phẩm"
+
+msgid "Price:"
+msgstr "Giá:"
+
+msgid "Quantity controls"
+msgstr "Điều chỉnh số lượng"
+
+msgid "Decrease quantity"
+msgstr "Giảm số lượng"
+
+msgid "Quantity"
+msgstr "Số lượng"
+
+msgid "Increase quantity"
+msgstr "Tăng số lượng"
+
+msgid "Select Options"
+msgstr "Chọn tùy chọn"
+
+msgid "Sign Up Now"
+msgstr "Đăng ký ngay"
+
+msgid "Add to Cart"
+msgstr "Thêm vào giỏ hàng"
+
+msgid "Cart Button with %d items"
+msgstr "Nút giỏ hàng có %d sản phẩm"
+
+msgid "Cart"
+msgstr "Giỏ hàng"
+
+msgid "Added to cart"
+msgstr "Đã thêm vào giỏ hàng"
+
+msgid "Shopping Cart"
+msgstr "Giỏ hàng"
+
