@@ -1,0 +1,50 @@
+# ===== Bí mật: KHÔNG BAO GIỜ commit =====
+wp-config.php
+wp-config-*.php
+!server/wp-config-them-dong.php
+.env
+.env.*
+*.sql
+*.sql.gz
+*.zip
+*.tar.gz
+*.bak
+*.log
+debug.log
+.htpasswd
+auth.json
+
+# ===== Lõi WordPress và mã bên thứ ba (cài từ WordPress.org) =====
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/index.php
+/license.txt
+/readme.html
+/xmlrpc.php
+wp-content/themes/
+wp-content/plugins/*
+!wp-content/plugins/hh-fixes/
+wp-content/languages/*
+!wp-content/languages/plugins/
+wp-content/languages/plugins/*
+!wp-content/languages/plugins/*-vi.po
+!wp-content/languages/plugins/*-vi.mo
+
+# ===== Dữ liệu sinh ra khi chạy =====
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/litespeed/
+wp-content/wpvividbackups/
+wp-content/backup*/
+wp-content/advanced-cache.php
+wp-content/object-cache.php
+
+# ===== Máy cá nhân =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+node_modules/
