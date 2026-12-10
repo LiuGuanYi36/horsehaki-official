@@ -66,6 +66,19 @@ Repo **không** chứa lõi WordPress, theme/plugin bên thứ ba, ảnh upload 
 
 **Không bao giờ** commit `wp-config.php`, file `.sql`, file sao lưu `.zip`, mật khẩu, khóa API hay token. `.gitignore` đã chặn sẵn các loại file này. Nếu lỡ commit, báo cả nhóm để đổi mật khẩu ngay, xóa khỏi lịch sử chưa đủ.
 
+## Công cụ AI hỗ trợ
+
+Nhóm có dùng công cụ AI khi xây dựng website và ghi lại ở đây cho minh bạch:
+
+| Công cụ | Đã hỗ trợ |
+|---|---|
+| Google Antigravity | Tham gia xây dựng website |
+| Claude (Anthropic) | Rà soát lỗi và bảo mật, viết plugin HorseHaki Fixes, cấu hình WooCommerce (giao hàng, thanh toán, thương hiệu, bộ lọc), chỉnh bố cục và bảng màu theo mockup, soạn tài liệu trong repo |
+
+Các công cụ AI không thay đổi giấy phép của mã: mọi mã trong repo phát hành theo GPL như bên dưới.
+Thành viên phụ trách phần nào phải đọc hiểu và tự giải thích được phần mã đó khi vấn đáp.
+Nhật ký dùng AI chi tiết của từng thành viên đặt trong `docs/nhat-ky-ai/`.
+
 ## Giấy phép
 
 Mã của nhóm phát hành theo **GNU GPL v3** (xem [`LICENSE`](LICENSE)), tương thích với WordPress và các plugin GPL đang dùng.
