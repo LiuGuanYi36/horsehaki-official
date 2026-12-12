@@ -10,7 +10,7 @@ Công cụ AI đã dùng:
 |---|---|
 | **Claude** (Anthropic) | Rà soát lỗi từ bản sao lưu và log, viết plugin nhỏ HorseHaki Fixes, thiết kế mockup, thao tác trực tiếp trên wp-admin / DirectAdmin / GitHub qua trình duyệt khi mình cho phép |
 | **Gemini** (Google) | Lên kế hoạch từng bước, hướng dẫn sửa `wp-config.php` và `.htaccess`, soạn lệnh `/plan` cho Antigravity |
-| **Google Antigravity** | Tác nhân chạy lệnh `/plan` do Gemini soạn, sửa trong wp-admin bằng trình duyệt tích hợp, xuất báo cáo nghiệm thu |
+| **Google Antigravity** | Tác nhân chạy lệnh `/plan` do Gemini soạn, sửa trong wp-admin bằng trình duyệt tích hợp, xuất báo cáo nghiệm thu; thiết kế lại thẻ sản phẩm và trang chi tiết sản phẩm theo mẫu CellphoneS |
 
 Nguyên tắc mình tự đặt khi dùng AI:
 
@@ -60,7 +60,27 @@ Nguyên tắc mình tự đặt khi dùng AI:
 - **Kiểm chứng:** chạy `curl.exe -I https://horsehaki.id.vn/thanh-toan/` và `/gio-hang/`, cả hai trả `301` về `/checkout-2/` và `/cart/`.
 - **Lưu ý bảo mật:** phần sửa `wp-config.php` và `.htaccess` mình tự làm trong DirectAdmin, không giao cho AI; `wp-config.php` không đưa lên GitHub (đã chặn trong `.gitignore`), repo chỉ có phần bổ sung đã bỏ thông tin bí mật (`server/`).
 
-## Lần 5 – Đối chiếu rubric, tham khảo site thật, thêm so sánh sản phẩm (Claude, khoảng 07–10/12)
+## Lần 5 – Thiết kế kiểu CellphoneS cho thẻ sản phẩm và trang chi tiết (Google Antigravity, trước đợt đổi màu 10/12)
+
+- **Mình hỏi:** ba yêu cầu nối tiếp trong cùng một phiên:
+  1. > "Tham khảo design https://cellphones.com.vn/"
+
+     Lúc này site vẫn dùng tông đen – đỏ. Mình muốn học cách một site bán lẻ lớn trình bày thẻ sản phẩm, khu ưu đãi và trang chi tiết sản phẩm, rồi áp dụng cho HorseHaki.
+  2. Sau khi xem kết quả, trang chi tiết sản phẩm vẫn lệch và thô nên mình yêu cầu:
+     > "Design lại các trang sản phẩm."
+  3. Thử mua hàng trên trang mới, mình thấy nút chính nên nằm trên cùng:
+     > "Cho Mua ngay lên trên và Thêm giỏ hàng bên dưới."
+- **AI làm:**
+  - Thẻ sản phẩm (trang chủ, cửa hàng): thêm thanh "Mã LeVi giảm thêm 20%" dưới giá, nhãn góc "Trả góp 0%".
+  - Trang chủ: thanh 8 thương hiệu bấm vào lọc sản phẩm, hai hộp Ưu đãi sinh viên/hội viên và Ưu đãi thanh toán/dịch vụ.
+  - Trang chi tiết sản phẩm: Antigravity tìm ra 4 nguyên nhân làm trang lệch (cột bên trống chiếm 319px, thiếu thẻ `<h1>` tên sản phẩm, nút "Thêm vào giỏ hàng" gãy 2 dòng, nhãn chồng nhau ở "Sản phẩm tương tự") rồi làm lại bố cục 2 cột rộng 1200px; thêm hộp "Khuyến mãi đi kèm" có vé mã LeVi bấm để sao chép và lưới 2×2 "Cam kết sản phẩm" (Code Snippet #6), áp dụng cho cả 20 sản phẩm.
+  - Đổi thứ tự nút: "Mua ngay" ở hàng trên cạnh ô số lượng, "Thêm vào giỏ hàng" chiếm cả chiều rộng ở hàng dưới.
+- **Kiểm chứng:**
+  - Antigravity tự kiểm: CSS xuất bản 0 lỗi, xóa cache LiteSpeed, chụp lại trên máy tính (1440×900) và điện thoại (390×844) với 2 sản phẩm Aqara Smart Lock U200 và Razer Viper V3 Pro. Trong lúc chụp, nó tự phát hiện thêm 2 lỗi CSS (nút bị co do `::before` của clearfix, chữ tab "Mô tả" trùng màu nền) và sửa luôn.
+  - Mình tự kiểm: Ctrl + F5 xem từng trang, thử bấm mua. Yêu cầu đổi thứ tự nút ở bước 3 chính là kết quả của lần tự kiểm này.
+- **Bài học:** Antigravity bắt chước CellphoneS quá sát, thêm cả những thứ shop không có thật ("Trả góp 0%", hạng hội viên Silver). Ở Lần 7 mình đã bỏ các nhãn này. Hộp khuyến mãi mã LeVi và lưới cam kết thì đúng với chính sách của shop nên giữ lại; ngày 13/12 mình kiểm lại trang chi tiết sản phẩm, hai phần này vẫn hiển thị đúng.
+
+## Lần 6 – Đối chiếu rubric, tham khảo site thật, thêm so sánh sản phẩm (Claude, khoảng 07–10/12)
 
 - **Mình hỏi:** ba bước:
   1. Gửi file tiêu chí chấm điểm của môn và nhờ đối chiếu xem site đang đạt và thiếu tiêu chí nào. Mình nói rõ mình chỉ phụ trách **thiết kế và chức năng**, phần nội dung, SEO và báo cáo để các thành viên khác tự làm.
@@ -72,7 +92,7 @@ Nguyên tắc mình tự đặt khi dùng AI:
 - **AI làm:** đối chiếu từng tiêu chí (vì vậy giữ Site Kit, AI Engine và nút Zalo/Facebook theo yêu cầu rubric); cài WPC Smart Compare (GPL), Việt hóa, chọn trường hiển thị.
 - **Kiểm chứng:** thêm 4 sản phẩm vào bảng so sánh, mở bảng hiển thị đúng.
 
-## Lần 6 – Thiết kế lại giao diện (Claude, 10/12)
+## Lần 7 – Thiết kế lại giao diện (Claude, 10/12)
 
 - **Mình hỏi:** "Thiết kế lại tất cả các trang." Khi AI hỏi cách làm, mình chọn **làm mockup trước, duyệt xong mới sửa site thật**, áp dụng cho tất cả các trang. Xem mockup xong, mình đổi ý về màu:
   > "Đổi sang tông màu hiện đại phù hợp với sản phẩm."
@@ -82,9 +102,9 @@ Nguyên tắc mình tự đặt khi dùng AI:
 
   Mình cũng gửi danh sách 5 thành viên kèm MSSV và vai trò để làm phần đội ngũ trên trang Giới thiệu.
 - **AI làm:** mockup 13 trang trên canvas; áp lên site thật: bảng màu, nhãn giảm giá hiện % thật, thanh 3 bước Giỏ hàng → Thanh toán → Hoàn tất, bộ lọc thương hiệu (tạo 12 thương hiệu cho 20 sản phẩm), lưới cửa hàng 4 cột, giỏ hàng 2 cột, khối đầu trang Giới thiệu/Liên hệ, phần đội ngũ 5 người và bảng giấy phép.
-- **Mình kiểm:** sao lưu database trước khi sửa; xem lại từng trang sau khi xóa cache; yêu cầu bỏ các cam kết không có thật như "Trả góp 0%", "Đặc quyền Silver".
+- **Mình kiểm:** sao lưu database trước khi sửa; xem lại từng trang sau khi xóa cache; bỏ các cam kết không có thật còn sót từ Lần 5 như "Trả góp 0%", "Đặc quyền Silver".
 
-## Lần 7 – Dễ nhìn, dễ dùng trên điện thoại (Claude, 10/12)
+## Lần 8 – Dễ nhìn, dễ dùng trên điện thoại (Claude, 10/12)
 
 - **Mình hỏi:**
   > "Chỉnh lại bố cục cho người dùng dễ nhìn, dễ dùng, dễ thao tác."
@@ -93,13 +113,13 @@ Nguyên tắc mình tự đặt khi dùng AI:
 - **AI làm:** đo trên khung 390px: bộ lọc cửa hàng bị đẩy xuống dưới 12 sản phẩm (cách đầu trang ~3.580px) → đưa lên đầu (~840px); nút bấm tối thiểu 44px; chữ tối thiểu 12–13px; nút nổi trên điện thoại từ 5 còn 3.
 - **AI sai và tự sửa:** một luật CSS cho link ở footer làm lệch 3 nút nổi Zalo/Facebook/điện thoại; đã phát hiện khi kiểm lại và sửa ngay.
 
-## Lần 8 – GitHub và phân công (Claude, 10–13/12)
+## Lần 9 – GitHub và phân công (Claude, 10–13/12)
 
 - **Mình hỏi:** "Làm GitHub", chọn repo **công khai** và tạo repo mới thay cho repo cũ. Mình bổ sung: "Antigravity có tham gia xây dựng" để README ghi đúng các công cụ AI đã dùng. Sau đó gửi ảnh hồ sơ GitHub của 4 thành viên và nhờ "thêm thành viên".
 - **AI làm:** tạo repo `LiuGuanYi36/horsehaki-official` (README, LICENSE GPL-3.0, `.gitignore` chặn `wp-config.php`, `.sql`, `.zip`), mời 4 thành viên làm cộng tác viên, lập bảng phân công 32 việc theo rubric, chép CSS bổ sung lên `design/custom.css` (kiểm bằng mã băm, khớp 100%).
 - **Mình làm:** tự đăng nhập GitHub và tự nhập mã xác minh email khi GitHub yêu cầu.
 
-## Lần 9 – Kiểm thử chức năng và chatbot AI (Claude, 13/12)
+## Lần 10 – Kiểm thử chức năng và chatbot AI (Claude, 13/12)
 
 - **Mình hỏi:** trước hết nhờ AI kiểm tra site còn thiếu những việc gì để lập bảng phân công cho cả nhóm, sau đó:
   > "Làm tất cả công việc của tôi."
@@ -116,6 +136,6 @@ Nguyên tắc mình tự đặt khi dùng AI:
 ## Tự đánh giá
 
 - AI giúp nhanh nhất ở phần **đọc log, tìm lỗi và làm việc lặp lại** (dịch chuỗi, gán thương hiệu cho 20 sản phẩm, đo kích thước nút trên điện thoại).
-- AI **có sai**: luật CSS làm lệch nút nổi, `RedirectMatch` không chạy, chọn model chatbot không dùng được. Cả ba đều được phát hiện nhờ **kiểm lại trên trang thật**, không tin ngay câu "đã xong".
+- AI **có sai**: thêm nhãn "Trả góp 0%" không có thật, luật CSS làm lệch nút nổi, `RedirectMatch` không chạy, chọn model chatbot không dùng được. Cả bốn đều được phát hiện nhờ **kiểm lại trên trang thật**, không tin ngay câu "đã xong".
 - Các quyết định thiết kế (làm mockup trước, đổi màu, bỏ ảnh anime, không làm số liệu giả) là **mình chọn**; AI đưa phương án và làm theo.
 - Việc còn tự làm tay: đổi mật khẩu database và Salts, bật 2FA, kiểm tra giao diện trên điện thoại thật.
