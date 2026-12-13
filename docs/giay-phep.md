@@ -8,18 +8,18 @@ Giấy phép của theme và plugin ghi theo dòng `License:` trong `readme.txt`
 | Astra | Theme | GPLv2 trở lên | wordpress.org/themes/astra |
 | WooCommerce | Plugin | GPLv3 | wordpress.org/plugins/woocommerce |
 | Elementor | Plugin | GPLv3 | wordpress.org/plugins/elementor |
-| Header Footer Elementor | Plugin | | |
+| Header Footer Elementor | Plugin | GPLv2 or later | wordpress.org/plugins/header-footer-elementor |
 | FiboSearch | Plugin | GPLv2 trở lên | wordpress.org/plugins/ajax-search-for-woocommerce |
 | WPC Smart Compare | Plugin | GPL (ghi theo readme.txt) | wordpress.org/plugins/woo-smart-compare |
-| Modern Cart | Plugin | | |
-| Power Coupons | Plugin | | |
-| SureForms | Plugin | | |
-| SureRank | Plugin | | |
-| LiteSpeed Cache | Plugin | | |
-| WP 2FA | Plugin | | |
-| WPvivid Backup | Plugin | | |
-| Site Kit by Google | Plugin | | |
-| AI Engine | Plugin | | |
+| Modern Cart | Plugin | GPLv2 trở lên | wordpress.org/plugins/modern-cart |
+| Power Coupons | Plugin | GPLv2 or later | wordpress.org/plugins/power-coupons |
+| SureForms | Plugin | GPLv2 or later | wordpress.org/plugins/sureforms |
+| SureRank | Plugin | GPLv2 or later | wordpress.org/plugins/surerank |
+| LiteSpeed Cache | Plugin | GPLv3 | wordpress.org/plugins/litespeed-cache |
+| WP 2FA | Plugin | GPLv3 | wordpress.org/plugins/wp-2fa |
+| WPvivid Backup | Plugin | GPLv3 or later | wordpress.org/plugins/wpvivid-backuprestore |
+| Site Kit by Google | Plugin | Apache License 2.0 | wordpress.org/plugins/google-site-kit |
+| AI Engine | Plugin | GPLv2 or later | wordpress.org/plugins/ai-engine |
 | HorseHaki Fixes | Plugin nhóm tự viết | GPLv2 trở lên | repo này |
 
 ## Ảnh
