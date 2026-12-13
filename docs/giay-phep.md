@@ -28,4 +28,4 @@ Giấy phép của theme và plugin ghi theo dòng `License:` trong `readme.txt`
 
 | Ảnh | Nguồn | Ghi chú |
 |---|---|---|
-| | | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/6ba881b2-e3c4-45f7-9f49-cf1169146d72" />| https://www.thietbiso.vn/blog/samsung-the-freestyle-gen-2-sai-lam-khi-chon | ảnh minh họa cho mục đích học tập |
