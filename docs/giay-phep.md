@@ -29,4 +29,4 @@ Giấy phép của theme và plugin ghi theo dòng `License:` trong `readme.txt`
 | Ảnh | Nguồn | Ghi chú |
 |---|---|---|
 |<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/6ba881b2-e3c4-45f7-9f49-cf1169146d72" />| https://www.thietbiso.vn/blog/samsung-the-freestyle-gen-2-sai-lam-khi-chon | ảnh minh họa cho mục đích học tập |
-|<img width="447" height="447" alt="Camera-AI-ngoai-troi-Imou-Cruiser-Dual-2" src="https://github.com/user-attachments/assets/a7cab988-c97b-4e99-b968-36a49872c814" />| https://imoucenter.vn/camera-imou-2-mat-ipc-s7xp-10m0wed-10mp/ | ảnh minh họa cho mục đích học tập
+|<img width="150" height="150" alt="Camera-AI-ngoai-troi-Imou-Cruiser-Dual-2" src="https://github.com/user-attachments/assets/a7cab988-c97b-4e99-b968-36a49872c814" />| https://imoucenter.vn/camera-imou-2-mat-ipc-s7xp-10m0wed-10mp/ | ảnh minh họa cho mục đích học tập
