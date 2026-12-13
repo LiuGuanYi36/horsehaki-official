@@ -11,7 +11,7 @@ Website bán thiết bị công nghệ và phụ kiện gaming, xây dựng hoà
 | Mai Ngọc Minh Thư | 126000577 | |
 | Cao Quốc Nhật | 126001196 | |
 | Lê Vi | 126001507 | |
-| Hoàng Vinh Quang | 126001321 | |
+| Hoàng Vinh Quang | 126001321 | Cập nhật hình ảnh và thông tin sản phẩm |
 
 Mỗi thành viên tự điền phần mình phụ trách vào bảng này trong commit đầu tiên của mình.
 
