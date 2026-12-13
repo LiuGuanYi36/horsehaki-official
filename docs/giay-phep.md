@@ -30,22 +30,21 @@ Giấy phép của theme và plugin ghi theo dòng `License:` trong `readme.txt`
 |---|---|---|
 |<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/6ba881b2-e3c4-45f7-9f49-cf1169146d72" />| https://www.thietbiso.vn/blog/samsung-the-freestyle-gen-2-sai-lam-khi-chon | ảnh minh họa cho mục đích học tập |
 |<img width="150" height="150" alt="Camera-AI-ngoai-troi-Imou-Cruiser-Dual-2" src="https://github.com/user-attachments/assets/a7cab988-c97b-4e99-b968-36a49872c814" />| https://imoucenter.vn/camera-imou-2-mat-ipc-s7xp-10m0wed-10mp/ | ảnh minh họa cho mục đích học tập
-|<img width="150" height="150" alt="Khoa-cua-thong-minh-Aqara-Smart-Lock-U200-600x600" src="https://github.com/user-attachments/assets/e270d10f-834a-4916-a378-fcbce65700d7" /> |  |
-|<img width="150" height="150" alt="May-loc-khong-khi-Dyson-Purifier-TP09-300x300" src="https://github.com/user-attachments/assets/489e6bdf-fac3-4e64-9a7a-941105461d73" /> |  |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b78389b1-764a-4fd3-8a63-c0c134d87316" /> |  |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/066374be-1966-4e45-8c4a-719d43812171" /> |  |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/9aebb48b-66b6-44a4-ae8f-b319a43ac859" /> |  |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/e6abc3e9-e5ef-453c-925e-c23787281fa9" /> |  |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/ebf5f900-4c10-4c0d-97c4-9f7a0b5fbc7f" /> |  |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/5abdd342-b373-45b4-80ef-023c5d945033" /> |  |  
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/92e57359-823f-4053-98ac-efcf50a1e0ac" /> |  |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/2c79c3b8-c192-4cc1-a925-8d5a2da552a5" /> |  |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b1f44e64-3fb9-4c91-bc5f-4302ec980780" /> |  |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/3cac94ac-67f3-4d96-a14b-af4e9bac8c33" /> |  |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/6f7f146a-bcc5-4b99-8811-0040a691c46b" /> |  |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b65988b9-654d-4d1f-93e9-6d427769bd48" /> |  |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/5ced091e-11ee-481e-a5c3-d80e0479c02f" /> |  |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/091ed1f5-5a1d-4f29-9ec1-fff16ac2759e" /> |  |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b5f6344b-b651-4922-83c3-b7f5db78b864" /> |  |
-|<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/75a6f532-f149-44d1-98b5-46e8492d2df3" />
- |  |
+|<img width="150" height="150" alt="Khoa-cua-thong-minh-Aqara-Smart-Lock-U200-600x600" src="https://github.com/user-attachments/assets/e270d10f-834a-4916-a378-fcbce65700d7" /> | https://akia.vn/thiet-bi-smarthome/khoa-cua-thong-minh/smart-lock-u200-lite |  |
+|<img width="150" height="150" alt="May-loc-khong-khi-Dyson-Purifier-TP09-300x300" src="https://gi-thub.com/user-attachments/assets/489e6bdf-fac3-4e64-9a7a-941105461d73" /> | https://cellphones.com.vn/may-l-c-khong-khui-dyson-purifier-cool-formaldehyde-tr-ng.html |  |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b78389b1-764a-4fd3-8a63-c0c134d87316" /> | https://thietbingoainhap.com/robot-hut-bui-lau-nha-roborock-s8-maxv-ultra/ | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/066374be-1966-4e45-8c4a-719d43812171" /> | https://www.dienmayxanh.com/dan-loa-dvd/loa-bluetooth-jbl-authentics-auth200 | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/9aebb48b-66b6-44a4-ae8f-b319a43ac859" /> | https://nguyencongpc.vn/ban-phim-co-asus-rog-azoth-usbbluetooth24gz | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/e6abc3e9-e5ef-453c-925e-c23787281fa9" /> | https://nguyenvu.store/san-pham/chuot-gaming-razer-viper-v3-pro-white-2/ | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/ebf5f900-4c10-4c0d-97c4-9f7a0b5fbc7f" /> | https://cellphones.com.vn/apple-watch-ultra-4-49mm-5g-vien-titan-day-ocean.html | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/5abdd342-b373-45b4-80ef-023c5d945033" /> | https://www.thegioididong.com/tai-nghe/tai-nghe-bluetooth-chup-tai-sony-wh1000xm5 | | 
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/92e57359-823f-4053-98ac-efcf50a1e0ac" /> | https://www.thegioididong.com/man-hinh-may-tinh/asus-proart-27-inch-4k-pa279crv | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/2c79c3b8-c192-4cc1-a925-8d5a2da552a5" /> |  | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b1f44e64-3fb9-4c91-bc5f-4302ec980780" /> |  | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/3cac94ac-67f3-4d96-a14b-af4e9bac8c33" /> |  | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/6f7f146a-bcc5-4b99-8811-0040a691c46b" /> |  | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b65988b9-654d-4d1f-93e9-6d427769bd48" /> |  | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/5ced091e-11ee-481e-a5c3-d80e0479c02f" /> |  | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/091ed1f5-5a1d-4f29-9ec1-fff16ac2759e" /> |  | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b5f6344b-b651-4922-83c3-b7f5db78b864" /> |  | |
+|<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/75a6f532-f149-44d1-98b5-46e8492d2df3" /> |  | |
