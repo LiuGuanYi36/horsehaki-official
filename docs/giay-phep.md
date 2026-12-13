@@ -33,18 +33,33 @@ Giấy phép của theme và plugin ghi theo dòng `License:` trong `readme.txt`
 |<img width="150" height="150" alt="Khoa-cua-thong-minh-Aqara-Smart-Lock-U200-600x600" src="https://github.com/user-attachments/assets/e270d10f-834a-4916-a378-fcbce65700d7" /> |  |
 |<img width="150" height="150" alt="May-loc-khong-khi-Dyson-Purifier-TP09-300x300" src="https://github.com/user-attachments/assets/489e6bdf-fac3-4e64-9a7a-941105461d73" /> |  |
 |<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b78389b1-764a-4fd3-8a63-c0c134d87316" /> |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
+|<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/066374be-1966-4e45-8c4a-719d43812171" />
+ |  |
+|<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/9aebb48b-66b6-44a4-ae8f-b319a43ac859" />
+ |  |
+|<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/e6abc3e9-e5ef-453c-925e-c23787281fa9" />
+ |  |
+|<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/ebf5f900-4c10-4c0d-97c4-9f7a0b5fbc7f" />
+ |  |
+|<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/5abdd342-b373-45b4-80ef-023c5d945033" />
+ |  |
+|<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/92e57359-823f-4053-98ac-efcf50a1e0ac" />
+ |  |
+|<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/2c79c3b8-c192-4cc1-a925-8d5a2da552a5" />
+ |  |
+|<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/b1f44e64-3fb9-4c91-bc5f-4302ec980780" />
+ |  |
+|<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/3cac94ac-67f3-4d96-a14b-af4e9bac8c33" />
+ |  |
+|<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/6f7f146a-bcc5-4b99-8811-0040a691c46b" />
+ |  |
+|<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/b65988b9-654d-4d1f-93e9-6d427769bd48" />
+ |  |
+|<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/5ced091e-11ee-481e-a5c3-d80e0479c02f" />
+ |  |
+|<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/091ed1f5-5a1d-4f29-9ec1-fff16ac2759e" />
+ |  |
+|<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/b5f6344b-b651-4922-83c3-b7f5db78b864" />
+ |  |
+|<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/75a6f532-f149-44d1-98b5-46e8492d2df3" />
+ |  |
