@@ -39,11 +39,11 @@ Giấy phép của theme và plugin ghi theo dòng `License:` trong `readme.txt`
 |<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/ebf5f900-4c10-4c0d-97c4-9f7a0b5fbc7f" /> | https://cellphones.com.vn/apple-watch-ultra-4-49mm-5g-vien-titan-day-ocean.html | |
 |<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/5abdd342-b373-45b4-80ef-023c5d945033" /> | https://www.thegioididong.com/tai-nghe/tai-nghe-bluetooth-chup-tai-sony-wh1000xm5 | | 
 |<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/92e57359-823f-4053-98ac-efcf50a1e0ac" /> | https://www.thegioididong.com/man-hinh-may-tinh/asus-proart-27-inch-4k-pa279crv | |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/2c79c3b8-c192-4cc1-a925-8d5a2da552a5" /> |  | |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b1f44e64-3fb9-4c91-bc5f-4302ec980780" /> |  | |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/3cac94ac-67f3-4d96-a14b-af4e9bac8c33" /> |  | |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/6f7f146a-bcc5-4b99-8811-0040a691c46b" /> |  | |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b65988b9-654d-4d1f-93e9-6d427769bd48" /> |  | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/2c79c3b8-c192-4cc1-a925-8d5a2da552a5" /> | https://www.dienmayxanh.com/man-hinh-may-tinh/samsung-gaming-odyssey-oled-g8-34-inch-uwqhd-ls34bg850sexxv | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b1f44e64-3fb9-4c91-bc5f-4302ec980780" /> | https://fptshop.com.vn/may-tinh-xach-tay/asus-zenbook-pro-duo-ux8402vu-p1028w-i9-13900h | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/3cac94ac-67f3-4d96-a14b-af4e9bac8c33" /> | https://cellphones.com.vn/dien-thoai-xiaomi-15-ultra-1tb.html | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/6f7f146a-bcc5-4b99-8811-0040a691c46b" /> | https://www.dienmayxanh.com/may-tinh-bang/ipad-mini-7-wifi | |
+|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b65988b9-654d-4d1f-93e9-6d427769bd48" /> | https://www.dienmayxanh.com/may-tinh-bang/samsung-galaxy-tab-s12-ultra-wifi-12gb-256gb | |
 |<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/5ced091e-11ee-481e-a5c3-d80e0479c02f" /> |  | |
 |<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/091ed1f5-5a1d-4f29-9ec1-fff16ac2759e" /> |  | |
 |<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b5f6344b-b651-4922-83c3-b7f5db78b864" /> |  | |
