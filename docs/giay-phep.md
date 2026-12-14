@@ -24,8 +24,6 @@ Giấy phép của theme và plugin ghi theo dòng `License:` trong `readme.txt`
 
 ## Ảnh
 
-Ảnh sản phẩm lấy từ trang của nhà sản xuất, chỉ dùng minh họa cho mục đích học tập. Người phụ trách ghi nguồn từng ảnh ở đây.
-
 Ảnh sản phẩm dùng cho mục đích học tập, lấy từ các trang/hãng đã ghi nguồn dưới đây.
 
 | *Ảnh* | *Nguồn* | *Ghi chú* |
