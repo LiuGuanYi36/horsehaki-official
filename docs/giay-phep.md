@@ -26,14 +26,8 @@ Giấy phép của theme và plugin ghi theo dòng `License:` trong `readme.txt`
 
 Ảnh sản phẩm lấy từ trang của nhà sản xuất, chỉ dùng minh họa cho mục đích học tập. Người phụ trách ghi nguồn từng ảnh ở đây.
 
-| Ảnh | Nguồn | Ghi chú |
-|---|---|---|
-## Ảnh
-
 Ảnh sản phẩm dùng cho mục đích học tập, lấy từ các trang/hãng đã ghi nguồn dưới đây.
 
-| *Ảnh* | *Nguồn* | *Ghi chú* |
-| ----- | ----- | ----- |
 | *Ảnh* | *Nguồn* | *Ghi chú* |
 | ----- | ----- | ----- |
 | Máy chiếu bỏ túi Samsung The Freestyle 2 (SP-LFF3CLAXXXV) | https://www.samsung.com/vn/projectors/the-freestyle/lff3c-the-freestyle-2nd-gen--sp-lff3claxxxv/ | Samsung VN — mục đích học tập (4 ảnh) |
