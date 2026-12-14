@@ -28,23 +28,31 @@ Giấy phép của theme và plugin ghi theo dòng `License:` trong `readme.txt`
 
 | Ảnh | Nguồn | Ghi chú |
 |---|---|---|
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/6ba881b2-e3c4-45f7-9f49-cf1169146d72" />| https://www.thietbiso.vn/blog/samsung-the-freestyle-gen-2-sai-lam-khi-chon | ảnh minh họa cho mục đích học tập |
-|<img width="150" height="150" alt="Camera-AI-ngoai-troi-Imou-Cruiser-Dual-2" src="https://github.com/user-attachments/assets/a7cab988-c97b-4e99-b968-36a49872c814" />| https://imoucenter.vn/camera-imou-2-mat-ipc-s7xp-10m0wed-10mp/ | ảnh minh họa cho mục đích học tập |
-|<img width="150" height="150" alt="Khoa-cua-thong-minh-Aqara-Smart-Lock-U200-600x600" src="https://github.com/user-attachments/assets/e270d10f-834a-4916-a378-fcbce65700d7" /> | https://akia.vn/thiet-bi-smarthome/khoa-cua-thong-minh/smart-lock-u200-lite | ảnh minh họa cho mục đích học tập |
-|<img width="150" height="150" alt="May-loc-khong-khi-Dyson-Purifier-TP09-300x300" src="https://github.com/user-attachments/assets/742de669-a686-436a-8432-1da4bea65c52" />| https://cellphones.com.vn/may-l-c-khong-khui-dyson-purifier-cool-formaldehyde-tr-ng.html | ảnh minh họa cho mục đích học tập |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b78389b1-764a-4fd3-8a63-c0c134d87316" /> | https://thietbingoainhap.com/robot-hut-bui-lau-nha-roborock-s8-maxv-ultra/ | ảnh minh họa cho mục đích học tập |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/066374be-1966-4e45-8c4a-719d43812171" /> | https://www.dienmayxanh.com/dan-loa-dvd/loa-bluetooth-jbl-authentics-auth200 | ảnh minh họa cho mục đích học tập |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/9aebb48b-66b6-44a4-ae8f-b319a43ac859" /> | https://nguyencongpc.vn/ban-phim-co-asus-rog-azoth-usbbluetooth24gz | ảnh minh họa cho mục đích học tập |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/e6abc3e9-e5ef-453c-925e-c23787281fa9" /> | https://nguyenvu.store/san-pham/chuot-gaming-razer-viper-v3-pro-white-2/ | ảnh minh họa cho mục đích học tập |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/ebf5f900-4c10-4c0d-97c4-9f7a0b5fbc7f" /> | https://cellphones.com.vn/apple-watch-ultra-4-49mm-5g-vien-titan-day-ocean.html | ảnh minh họa cho mục đích học tập |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/5abdd342-b373-45b4-80ef-023c5d945033" /> | https://www.thegioididong.com/tai-nghe/tai-nghe-bluetooth-chup-tai-sony-wh1000xm5 | ảnh minh họa cho mục đích học tập | 
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/92e57359-823f-4053-98ac-efcf50a1e0ac" /> | https://www.thegioididong.com/man-hinh-may-tinh/asus-proart-27-inch-4k-pa279crv | ảnh minh họa cho mục đích học tập |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/2c79c3b8-c192-4cc1-a925-8d5a2da552a5" /> | https://www.dienmayxanh.com/man-hinh-may-tinh/samsung-gaming-odyssey-oled-g8-34-inch-uwqhd-ls34bg850sexxv | ảnh minh họa cho mục đích học tập |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b1f44e64-3fb9-4c91-bc5f-4302ec980780" /> | https://fptshop.com.vn/may-tinh-xach-tay/asus-zenbook-pro-duo-ux8402vu-p1028w-i9-13900h | ảnh minh họa cho mục đích học tập |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/3cac94ac-67f3-4d96-a14b-af4e9bac8c33" /> | https://cellphones.com.vn/dien-thoai-xiaomi-15-ultra-1tb.html | ảnh minh họa cho mục đích học tập |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/6f7f146a-bcc5-4b99-8811-0040a691c46b" /> | https://www.dienmayxanh.com/may-tinh-bang/ipad-mini-7-wifi | ảnh minh họa cho mục đích học tập |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b65988b9-654d-4d1f-93e9-6d427769bd48" /> | https://www.dienmayxanh.com/may-tinh-bang/samsung-galaxy-tab-s12-ultra-wifi-12gb-256gb | ảnh minh họa cho mục đích học tập |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/5ced091e-11ee-481e-a5c3-d80e0479c02f" /> | https://www.thegioididong.com/laptop/macbook-pro-14-inch-m5-16gb-1tb?code=0220042003483 | ảnh minh họa cho mục đích học tập |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/091ed1f5-5a1d-4f29-9ec1-fff16ac2759e" /> | https://fptshop.com.vn/may-tinh-xach-tay/lenovo-gaming-legion-pro-5-16iax10-u9-275hx-83f3002gvn | ảnh minh họa cho mục đích học tập |
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b5f6344b-b651-4922-83c3-b7f5db78b864" /> | https://www.thegioididong.com/tin-tuc/san-pham/samsung-galaxy-z-fold6-320721 | ảnh minh họa cho mục đích học tập |
-|<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/75a6f532-f149-44d1-98b5-46e8492d2df3" /> | https://fptshop.com.vn/dien-thoai/samsung-galaxy-s25-ultra |ảnh minh họa cho mục đích học tập |
+## Ảnh
+
+Ảnh sản phẩm dùng cho mục đích học tập, lấy từ các trang/hãng đã ghi nguồn dưới đây.
+
+| *Ảnh* | *Nguồn* | *Ghi chú* |
+| ----- | ----- | ----- |
+| *Ảnh* | *Nguồn* | *Ghi chú* |
+| ----- | ----- | ----- |
+| Máy chiếu bỏ túi Samsung The Freestyle 2 (SP-LFF3CLAXXXV) | https://www.samsung.com/vn/projectors/the-freestyle/lff3c-the-freestyle-2nd-gen--sp-lff3claxxxv/ | Samsung VN — mục đích học tập (4 ảnh) |
+| Camera AI ngoài trời Imou Cruiser Dual 2 | https://imou.vn/camera-imou-wifi-ngoai-troi/cruiser-dual-2-6mp.html | Imou VN — mục đích học tập (2 ảnh) |
+| Khóa cửa thông minh Aqara Smart Lock U200 | https://smarthomekit.vn/san-pham/khoa-aqara-u200-lock/ | Smart HomeKit — mục đích học tập (2 ảnh) |
+| Máy lọc không khí Dyson Purifier TP09 | https://dienmayquanghanh.com/quat-loc-khong-khi-dyson-purifier-cool-formaldehyde-tp09/ | Điện Máy Quang Hạnh — mục đích học tập (2 ảnh) |
+| Robot hút bụi Roborock S8 MaxV Ultra | https://roborock.com.vn/products/robot-hut-bui-roborock-s8-maxv-ultra | Roborock Vietnam — mục đích học tập (2 ảnh) |
+| Loa Bluetooth JBL Authentics 300 | https://vn.jbl.com/iconic-bluetooth-speakers/AUTHENTICS-300.html | JBL Việt Nam — mục đích học tập (3 ảnh) |
+| Bàn phím cơ không dây ASUS ROG Azoth | https://www.thegioididong.com/ban-phim/ban-phim-co-bluetooth-asus-rog-azoth-wireless-mechanical-gaming-snow | Thế Giới Di Động — mục đích học tập (2 ảnh) |
+| Chuột Gaming Razer Viper V3 Pro | https://gearvn.com/products/chuot-razer-khong-day-viper-v3-pro-den | GEARVN — mục đích học tập (2 ảnh) |
+| Đồng hồ Apple Watch Ultra 2 49mm | https://www.thegioididong.com/dong-ho-thong-minh/apple-watch-ultra-2-lte-49mm-vien-titanium-day-alpine-size-s | Thế Giới Di Động — mục đích học tập (3 ảnh) |
+| Tai nghe chụp tai Sony WH-1000XM5 | https://www.sony.com.vn/electronics/tai-nghe-choang-dau-tai-nghe/wh-1000xm5 | Sony Vietnam — mục đích học tập (2 ảnh) |
+| Màn hình Đồ họa ASUS ProArt 4K | https://vn.store.asus.com/man-hinh-thiet-ke-do-hoa-chuyen-nghiep-asus-proart-pa279cv.html | ASUS Store — mục đích học tập (2 ảnh) |
+| 32 Inch Odyssey OLED G8 G80SH 4K 240Hz Màn Hình Gaming | https://www.samsung.com/vn/monitors/gaming/odyssey-oled-g8-g80sh-32-inch-4k-uhd-240hz-ls32hg802sexxv/ | Samsung VN — mục đích học tập (3 ảnh) |
+| Laptop ASUS Zenbook Duo OLED | https://lapvip.vn/asus-zenbook-duo-ux8406ca-pz109ws \| https://www.asus.com/vn/laptops/for-home/zenbook/asus-zenbook-duo-ux8407/where-to-buy/ | Lapvip.vn & ASUS — mục đích học tập (2 ảnh) |
+| Xiaomi 15 Ultra 5G 512GB | https://www.mi.com/vn/product/xiaomi-15-ultra/buy/ | Xiaomi Việt Nam — mục đích học tập (2 ảnh) |
+| iPad Mini 7 WiFi 128GB | https://www.thegioididong.com/may-tinh-bang/ipad-mini-7-wifi | Thế Giới Di Động — mục đích học tập (3 ảnh) |
+| Samsung Galaxy Tab S10 Ultra 5G | https://viettelstore.vn/may-tinh-bang/samsung-galaxy-tab-s10-ultra-5g-12gb-256gb-pid340717.html \| https://www.samsung.com/vn/business/tablets/galaxy-tab-s/ | Viettel Store & Samsung Việt Nam — mục đích học tập (2 ảnh) |
+| MacBook Pro 14 M4 16GB/512GB | https://www.thegioididong.com/laptop/macbook-pro-14-inch-m4-16gb-512gb | Thế Giới Di Động — mục đích học tập (2 ảnh) |
+| Laptop Gaming Lenovo Legion Pro 5 | https://fptshop.com.vn/may-tinh-xach-tay/lenovo-gaming-legion-pro-5-16iax10-u9-275hx-83f3003vvn \| https://www.lenovo.com/vn/vi/p/laptops/legion-laptops/legion-pro-series/legion-pro-5-gen-8-16-inch-amd/len101g0025 | FPT Shop & Lenovo Việt Nam — mục đích học tập (2 ảnh) |
+| Samsung Galaxy Z Fold 6 5G 256GB | https://www.thegioididong.com/dtdd/samsung-galaxy-z-fold6 \| https://cuahangsamsung.vn/shop/product/samsung-galaxy-z-fold6-5g-12gb-256gb | Thegioididong.com & Cửa Hàng Trải Nghiệm SAMSUNG — mục đích học tập (3 ảnh) |
+| Samsung Galaxy S25 Ultra 5G 256GB | https://www.dienmayxanh.com/dien-thoai/samsung-galaxy-s25-ultra \| https://viettelstore.vn/dien-thoai/samsung-galaxy-s25-ultra-pid343211.html \| https://xtmobile.vn/ | Điện máy XANH, Viettel Store & XTmobile — mục đích học tập (3 ảnh) |
