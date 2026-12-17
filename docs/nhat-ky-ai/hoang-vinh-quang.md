@@ -15,7 +15,7 @@ Ngày ghi theo lịch sử thao tác và ghi chú công việc; bất kỳ mục
   <li>Chỉ sửa đúng phần liên quan, lưu/xuất bản xong thì kiểm tra lại trên giao diện hoặc bản xem trước trước khi cập nhật issue trên GitHub.</li>
 </ul><br>
 
-<h3>Lần 1 – Gỡ mục "Tuyển dụng" khỏi Footer Elementor và chuyển trang về Bản nháp</h3>
+<h3>Lần 1 – Gỡ mục "Tuyển dụng" khỏi Footer Elementor và chuyển trang về Bản nháp (16/12/2026)</h3>
 <ul>
   <li><strong>Mình hỏi:</strong> cách mở đúng chỗ chứa cột <strong>Khám phá</strong> ở chân trang website để xóa mục <strong>Tuyển dụng</strong>, và cách chuyển trang <strong>Tuyển dụng</strong> về <strong>Bản nháp</strong> để xử lý Issue #7.</li>
   <li><strong>AI làm:</strong> chỉ ra mẫu <strong>Footer — Elementor</strong> (trong trình tạo Header &amp; Footer Elementor), hướng dẫn tìm thẻ <code>&lt;li&gt;</code> chứa <code>tuyen-dung</code> dưới mục <strong>Khám phá</strong> trong khung <strong>Sửa HTML</strong>, lưu ý không cần chỉnh nhầm tab <strong>Thiết lập Menu</strong>, và hướng dẫn đổi trạng thái trang <strong>Tuyển dụng</strong> sang <strong>Bản nháp</strong>.</li>
@@ -23,7 +23,7 @@ Ngày ghi theo lịch sử thao tác và ghi chú công việc; bất kỳ mục
   <li><strong>Tự kiểm tra ra sao:</strong> quan sát khung xem trước và trang <strong>Tuyển dụng</strong> xác nhận mục <strong>Tuyển dụng</strong> đã được gỡ khỏi chân trang và trạng thái trang là <strong>Bản nháp</strong>.</li>
 </ul><br>
 
-<h3>Lần 2 – Cập nhật nguồn ảnh sản phẩm trong tài liệu giấy phép</h3>
+<h3>Lần 2 – Cập nhật nguồn ảnh sản phẩm trong tài liệu giấy phép (13/12/2026)</h3>
 <ul>
   <li><strong>Mình hỏi:</strong> cách rà soát và cập nhật danh sách nguồn ảnh sản phẩm trong <strong>docs/giay-phep.md</strong> cho đúng quy chuẩn ghi chú phục vụ mục đích học tập.</li>
   <li><strong>AI làm:</strong> hướng dẫn đối chiếu danh sách sản phẩm, chuẩn hóa mô tả mục đích học tập và kiểm tra định dạng bảng/đường dẫn nguồn trước khi lưu tài liệu.</li>
@@ -31,7 +31,7 @@ Ngày ghi theo lịch sử thao tác và ghi chú công việc; bất kỳ mục
   <li><strong>Tự kiểm tra ra sao:</strong> xem lại phần hiển thị trên GitHub để đảm bảo các dòng/cột rõ ràng, đường dẫn hợp lệ và không còn thông tin dư thừa.</li>
 </ul><br>
 
-<h3>Lần 3 – Tìm hiểu quy tắc bảo mật khi viết nhật ký dùng AI</h3>
+<h3>Lần 3 – Tìm hiểu quy tắc bảo mật khi viết nhật ký dùng AI (17/12/2026)</h3>
 <ul>
   <li><strong>Mình hỏi:</strong> giải thích ý nghĩa của yêu cầu <strong>"Không dán mật khẩu, khóa API hay nội dung wp-config vào nhật ký"</strong> và cho ví dụ các dạng thông tin cần tránh khi làm Issue #24.</li>
   <li><strong>AI làm:</strong> phân tích rủi ro lộ mật khẩu đăng nhập, khóa API dịch vụ ngoài và cấu hình <strong>wp-config.php</strong> trên repo GitHub, đồng thời chỉ cách viết nhật ký an toàn chỉ nêu thao tác và kết quả kiểm tra.</li>
