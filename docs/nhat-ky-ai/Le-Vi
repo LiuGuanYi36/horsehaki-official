@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nhật ký sử dụng AI — SEO, Tốc độ & Bảo mật (HorseHaki Official)</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: #1f2937;
+      max-width: 880px;
+      margin: 32px auto;
+      padding: 0 20px;
+      background-color: #f9fafb;
+    }
+    article {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 28px 32px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.6rem;
+      color: #111827;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 12px;
+    }
+    h2 {
+      font-size: 1.2rem;
+      color: #111827;
+      margin-top: 24px;
+    }
+    .meta {
+      background: #f3f4f6;
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    code {
+      background: #f3f4f6;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <article>
+    <header>
+      <h1>Nhật ký sử dụng AI — SEO, Tốc độ & Bảo mật</h1>
+      <div class="meta">
+        <p><strong>Người thực hiện:</strong> <code>vilepro3-cmd</code> (<code>ViCa</code>)</p>
+        <p><strong>Website / Kho lưu trữ:</strong> <code>horsehaki.id.vn</code> | <code>LiuGuanYi36/horsehaki-official</code></p>
+      </div>
+    </header>
+
+    <section>
+      <h2>Cách làm việc & quy tắc an toàn</h2>
+      <ul>
+        <li>Sử dụng AI để hỗ trợ định vị chỗ cấu hình, hướng dẫn thao tác từng bước và rà soát quy trình.</li>
+        <li>Tự đăng nhập quản trị WordPress và GitHub, tự thao tác và kiểm chứng kết quả trực tiếp trên hệ thống.</li>
+        <li>Không lưu mật khẩu, khóa API, token hay nội dung cấu hình nhạy cảm vào nhật ký.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>1. Sao lưu & Khôi phục (WPvivid Backup)</h2>
+      <ul>
+        <li><strong>Mục tiêu:</strong> Đảm bảo bản sao lưu đầy đủ hoạt động ổn định và có tài liệu quy trình sao lưu, khôi phục rõ ràng.</li>
+        <li><strong>Cách dùng AI:</strong> Tra cứu vị trí thư mục lưu trữ, cách trình bày tài liệu trong <code>docs/</code> và các bước kiểm tra sau khi sao lưu/khôi phục bằng <strong>WPvivid Backup</strong>.</li>
+        <li><strong>Kết quả đạt được:</strong> Hoàn tất bản sao lưu đầy đủ thành công và chuẩn bị nội dung tài liệu quy trình (<code>docs/wpvivid-backup-restore.md</code>) cho dự án.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Bảo mật tài khoản & hiển thị tác giả (WP 2FA & Hồ sơ)</h2>
+      <ul>
+        <li><strong>Mục tiêu:</strong> Kích hoạt xác thực hai yếu tố (<code>2FA</code>) cho tài khoản quản trị và đảm bảo tên tác giả hiển thị trên bài viết không trùng tên đăng nhập.</li>
+        <li><strong>Cách dùng AI:</strong> Hướng dẫn cấu hình chính sách trên <strong>WP 2FA</strong> (<code>2FA policies</code> / <code>Enforcement and exclusions</code>), bật <code>2FA</code> trong <strong>Hồ sơ</strong>, đổi <strong>Hiển thị tên công khai như</strong> và kiểm tra danh sách bài viết.</li>
+        <li><strong>Kết quả đạt được:</strong> Đã bật <code>2FA</code> cho tài khoản <code>ViCa</code> qua ứng dụng xác thực (<code>TOTP</code>) kèm mã dự phòng (<code>Backup codes</code>), rà soát tùy chọn ép buộc/loại trừ và kiểm tra tên tác giả trên bài viết hiển thị <code>MinhThu</code> (khác tên đăng nhập <code>ViCa</code>).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. SEO & Tốc độ website</h2>
+      <ul>
+        <li><strong>Mục tiêu:</strong> Hỗ trợ rà soát các hạng mục liên quan đến tối ưu SEO, hiệu năng/tốc độ trang và cập nhật tiến độ công việc trên kho lưu trữ.</li>
+        <li><strong>Cách dùng AI:</strong> Đối chiếu các bước cấu hình trên trang quản trị WordPress, kiểm tra trạng thái thực hiện và tổng hợp thông tin phục vụ cập nhật issue.</li>
+        <li><strong>Kết quả đạt được:</strong> Tổng hợp đầy đủ các đầu việc đã thực hiện, điểm cần kiểm tra tiếp và bằng chứng để hoàn tất theo dõi trên GitHub.</li>
+      </ul>
+    </section>
+  </article>
+</body>
+</html>
