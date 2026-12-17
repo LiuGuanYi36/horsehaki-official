@@ -9,7 +9,7 @@ Ngày ghi theo lịch sử thao tác và ghi chú công việc; bất kỳ mục
 
 <h3>Quy tắc an toàn mình áp dụng:</h3><br>
 <p><li>Tự đăng nhập wp-admin và GitHub; không dán mật khẩu, khóa API hay nội dung <strong>wp-config.php</strong> vào nhật ký.</li><br>
-Chỉ sửa đúng phần liên quan, lưu/xuất bản xong thì kiểm tra lại trên giao diện hoặc bản xem trước trước khi cập nhật issue trên GitHub.</p><br>
+<li>Chỉ sửa đúng phần liên quan, lưu/xuất bản xong thì kiểm tra lại trên giao diện hoặc bản xem trước trước khi cập nhật issue trên GitHub.</li></p><br>
 
 <h3>Lần 1 – Gỡ mục "Tuyển dụng" khỏi Footer Elementor và chuyển trang về Bản nháp</h3><br>
 <p><strong>Mình hỏi:</strong> cách mở đúng chỗ chứa cột <strong>Khám phá</strong> ở chân trang website để xóa mục <strong>Tuyển dụng</strong>, và cách chuyển trang <strong>Tuyển dụng</strong> về <strong>Bản nháp</strong> để xử lý Issue #7.<br>
