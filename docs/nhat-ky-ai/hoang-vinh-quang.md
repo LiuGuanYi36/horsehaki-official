@@ -1,4 +1,4 @@
-Nhật ký sử dụng AI – Hoàng Vinh Quang
+Nhật ký sử dụng AI – Hoàng Vinh Quang<br>
 Phần phụ trách: hỗ trợ cập nhật nội dung/chân trang, tài liệu nguồn ảnh và rà soát thao tác trên trang web https://horsehaki.id.vn.
 Ngày ghi theo lịch sử thao tác và ghi chú công việc; bất kỳ mục nào ghi "khoảng" hoặc "hôm nay" đều bám sát thực tế triển khai.
 Cách mình làm việc với AI
