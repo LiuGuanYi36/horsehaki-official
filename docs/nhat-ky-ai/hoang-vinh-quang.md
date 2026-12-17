@@ -8,7 +8,7 @@ Ngày ghi theo lịch sử thao tác và ghi chú công việc; bất kỳ mục
 <strong>AI (Gemini / Chế độ AI):</strong> Chỉ dẫn vị trí cài đặt/khối mã, gợi ý cách xử lý và giải thích quy tắc an toàn thông tin khi ghi nhật ký.</p><br>
 
 <h3>Quy tắc an toàn mình áp dụng:</h3><br>
-<p>Tự đăng nhập wp-admin và GitHub; không dán mật khẩu, khóa API hay nội dung <strong>wp-config.php</strong> vào nhật ký.<br>
+<p><li></li>Tự đăng nhập wp-admin và GitHub; không dán mật khẩu, khóa API hay nội dung <strong>wp-config.php</strong> vào nhật ký.<br>
 Chỉ sửa đúng phần liên quan, lưu/xuất bản xong thì kiểm tra lại trên giao diện hoặc bản xem trước trước khi cập nhật issue trên GitHub.</p><br>
 
 <h3>Lần 1 – Gỡ mục "Tuyển dụng" khỏi Footer Elementor và chuyển trang về Bản nháp</h3><br>
