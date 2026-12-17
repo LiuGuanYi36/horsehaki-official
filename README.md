@@ -10,8 +10,8 @@ Website bán thiết bị công nghệ và phụ kiện gaming, xây dựng hoà
 | Vũ Đức Thanh | 126001134 | Thiết kế giao diện & chức năng |
 | Mai Ngọc Minh Thư | 126000577 | Nội dung với slide |
 | Cao Quốc Nhật | 126001196 | |
-| Lê Vi | 126001507 | SEO & Tốc độ|
-| Hoàng Vinh Quang | 126001321 | Cập nhật hình ảnh và thông tin sản phẩm |
+| Lê Vi | 126001507 | SEO & Tốc độ, bảo mật & sao lưu|
+| Hoàng Vinh Quang | 126001321 | Cập nhật hình ảnh và thông tin sản phẩm, nội dung |
 
 Mỗi thành viên tự điền phần mình phụ trách vào bảng này trong commit đầu tiên của mình.
 
