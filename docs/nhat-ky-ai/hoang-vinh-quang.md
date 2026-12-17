@@ -41,4 +41,5 @@ Ngày ghi theo lịch sử thao tác và ghi chú công việc; bất kỳ mục
 
 <h3>Tự đánh giá</h3>
 <ul>
-  <li>AI hỗ trợ nhanh ở bước định vị chỗ sửa (như khối HTML trong <strong>Footer — Elementor</strong>), giải thích quy tắc và gợi ý cách kiểm tra
+  <li>AI hỗ trợ nhanh ở bước định vị chỗ sửa (như khối HTML trong <strong>Footer — Elementor</strong>), giải thích quy tắc và gợi ý cách kiểm tra.</li>
+  <li>Việc thao tác trực tiếp trên hệ thống, giữ kín thông tin bảo mật và kiểm chứng lại kết quả luôn do mình thực hiện và chịu trách nhiệm.</li>
