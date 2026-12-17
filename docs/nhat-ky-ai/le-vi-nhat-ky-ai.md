@@ -35,11 +35,3 @@
   <li><strong>Cách dùng AI:</strong> Dùng AI để đối chiếu các bước cấu hình trên trang quản trị WordPress (<code>horsehaki.id.vn</code>), kiểm tra trạng thái thực hiện và cập nhật tiến độ/bằng chứng trên GitHub Issues.</li>
   <li><strong>Kết quả đạt được:</strong> Có bức tranh rõ ràng về các hạng mục đã làm, các điểm cần kiểm tra tiếp và bằng chứng để cập nhật/đóng issue liên quan.</li>
 </ul>
-
-<hr>
-<h3>Ghi chú sử dụng</h3>
-<p>
-  <strong>Cách đưa vào dùng nhanh trên GitHub:</strong><br>
-  - Dán đoạn mã trên vào file nhật ký trong thư mục <code>docs/nhat-ky-ai</code> trên kho lưu trữ <code>horsehaki-official</code> qua thẻ <strong>Code</strong> rồi bấm commit.<br>
-  - Hoặc bổ sung từng phần tương ứng vào file nhật ký hiện có của bạn.
-</p>
