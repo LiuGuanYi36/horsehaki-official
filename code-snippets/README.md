@@ -6,6 +6,7 @@ Các đoạn mã nhỏ chạy bằng plugin **Code Snippets** (mã nguồn mở,
 |---|---|---|
 | `hh-hop-khuyen-mai-trang-san-pham.php` | #6 | Trang chi tiết sản phẩm: thanh tiêu đề + breadcrumb, nhãn trạng thái (còn hàng/hết hàng lấy từ WooCommerce), lưới 2×2 cam kết, hộp khuyến mãi mã LeVi, 4 sản phẩm tương tự |
 | `hh-tim-kiem.php` | #7 | Ô tìm kiếm Tin tức chỉ tìm bài viết; lượt tìm `/?s=` chuyển sang kết quả sản phẩm; Việt hóa trang kết quả tìm kiếm của Astra |
+| `hh-huy-don-hang.php` | #8 | Khách tự hủy đơn chưa giao (chờ thanh toán, tạm giữ, đang xử lý) ở Tài khoản và trang Tra cứu đơn hàng; hỏi lại trước khi hủy; đổi mục "Compare" trong menu Tài khoản thành "So sánh" |
 
 Các sửa lỗi bảo mật và chức năng khác nằm trong plugin riêng `wp-content/plugins/hh-fixes/`.
 
