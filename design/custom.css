@@ -1364,5 +1364,5 @@ html body .hh-hb-promo-tag{font-size:12px!important}
 html body .elementor-element-5cf1b17 a{display:inline-flex!important;align-items:center;min-height:36px}
 html body .hh-pdp-ticket-btn{min-height:40px!important;padding:0 14px!important}
 
-/* 10. Nút lên đầu trang nằm trên bong bóng chatbot AI */
-#ast-scroll-top{bottom:110px!important}
+/* 10. Nút lên đầu trang: góc phải, ngay dưới nút giỏ hàng (trên điện thoại vẫn ẩn, xem mục 6) */
+#ast-scroll-top{left:auto!important;right:34px!important;bottom:22px!important}
