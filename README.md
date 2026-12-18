@@ -26,6 +26,7 @@ Mỗi thành viên tự điền phần mình phụ trách vào bảng này trong
 | FiboSearch | Tìm kiếm sản phẩm | GPLv2 trở lên |
 | WPC Smart Compare | So sánh sản phẩm | GPL (ghi theo readme.txt) |
 | **HorseHaki Fixes** | Plugin nhóm tự viết (thư mục `wp-content/plugins/hh-fixes`) | GPLv2 trở lên |
+| **Code Snippets** + 2 snippet nhóm tự viết | Trang chi tiết sản phẩm, tìm kiếm tiếng Việt (thư mục `code-snippets`) | GPLv2 trở lên |
 
 Danh sách đầy đủ ở [`docs/giay-phep.md`](docs/giay-phep.md).
 
@@ -45,6 +46,7 @@ Chi tiết từng chức năng do plugin nào đảm nhận: [`docs/chuc-nang.md
 ```
 wp-content/plugins/hh-fixes/      Plugin nhóm tự viết (8 mục, có chú thích tiếng Việt)
 wp-content/languages/plugins/     Bản dịch tiếng Việt cho Modern Cart, Power Coupons
+code-snippets/                    2 snippet chạy bằng plugin Code Snippets (trang sản phẩm, tìm kiếm)
 server/htaccess-bo-sung.conf      Khối thêm vào .htaccess (chặn xmlrpc, chuyển hướng, header bảo mật, cache)
 server/uploads.htaccess           Đặt vào wp-content/uploads/.htaccess
 server/wp-config-them-dong.php    Các dòng thêm vào wp-config.php (không chứa mật khẩu)
